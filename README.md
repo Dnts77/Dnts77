@@ -107,7 +107,7 @@ lore: >
  
 <img src="assets/divider.svg" width="100%" alt=""/>
  
-## 🗺️ Chronicle of the Knight
+## 🗺️ Hunter's Journal
  
 <div align="center">
  
