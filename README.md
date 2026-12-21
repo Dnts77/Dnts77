@@ -83,7 +83,7 @@ lore: >
  
 <img src="assets/divider.svg" width="100%" alt=""/>
  
-## 🪬 Charms Equipped
+## ♣ Charms Equipped
  
 <div align="center">
 <sub>◈ = charms still being forged in 2026</sub><br>
