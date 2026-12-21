@@ -66,7 +66,7 @@ lore: >
  
 <img src="assets/divider.svg" width="100%" alt=""/>
  
-## 📜 Pilgrim's Path
+## 📜 Knight's Path
  
 <div align="center">
  
@@ -107,7 +107,7 @@ lore: >
  
 <img src="assets/divider.svg" width="100%" alt=""/>
  
-## 🗺️ Chronicle of the Wanderer
+## 🗺️ Chronicle of the Knight
  
 <div align="center">
  
