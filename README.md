@@ -1,4 +1,8 @@
-
+<div align="center">
+  <img src="assets/banner.svg" alt="Daniel Dantas - wanderer of the digital Hallownest" width="100%"/>
+</div>
+ 
+<div align="center">
  
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Cinzel&weight=600&size=20&pause=1400&color=CFE8FF&center=true&vCenter=true&width=620&lines=Descending+deeper+into+the+code...;Every+bug+is+a+hidden+cavern.;Geo+earned+one+commit+at+a+time.;Mobile+%7C+Back-End+%7C+Data+%2F+AI)](https://github.com/Dnts77)
  
@@ -61,6 +65,10 @@ lore: >
 </td>
 </tr>
 </table>
+ 
+<div align="center">
+  <img src="assets/stag-ride.gif" alt="A small wanderer riding a giant stag beetle through a lamplit cavern" width="480"/>
+</div>
  
 <img src="assets/divider.svg" width="100%" alt=""/>
  
