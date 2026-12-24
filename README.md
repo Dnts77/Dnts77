@@ -13,7 +13,7 @@
 <tr>
 <td width="55%" valign="top">
  
-### 🕯️ The Wanderer
+### 🕯️ The Knight
  
 ```yaml
 name: Daniel Dantas
