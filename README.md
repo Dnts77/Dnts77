@@ -54,7 +54,7 @@ lore: >
  
 <br/>
  
-![Visitors](https://komarev.com/ghpvc/?username=Dnts77&color=2a3140&style=flat-square&label=wanderers)
+![Visitors](https://komarev.com/ghpvc/?username=Dnts77&color=2a3140&style=flat-square&label=knights)
  
 </td>
 </tr>
